@@ -1,1 +1,41 @@
-# Online-Retail-SQL-Project
+# Online Retail Sales and Customer Analysis: An SQL Case Study
+ 
+## Table of Contents
+1. [Introduction](#introduction)
+2. [Objective](#objective)
+3. [Dataset](#dataset)
+4. [Tools](#tools)
+5. [Data Cleaning](#data-cleaning)
+6. [Database Design](#database-design)
+7. [Questions and Analysis](#questions-and-analysis)
+8. [Key Findings](#key-findings)
+9. [Recommendations](#recommendations)
+10. [Limitations](#limitations)
+ 
+## Introduction
+An online retailer has a year of transaction records. In this case study I act as its data analyst and use SQL to understand how the business is performing.
+ 
+## Objective
+To find out what drives sales, which products and customers matter most, and how much is lost to cancellations, then suggest actions based on the results.
+ 
+## Dataset
+- **Source:** [UCI Online Retail](https://archive.ics.uci.edu/dataset/352/online+retail)
+- **Period:** 1 December 2010 to 9 December 2011
+- **Size:** 541,909 rows, 8 columns, 38 countries
+- **One row:** one product line on an invoice
+ 
+| Column | Meaning |
+| --- | --- |
+| InvoiceNo | Invoice number; starts with C if cancelled |
+| StockCode | Product code |
+| Description | Product name |
+| Quantity | Units on the line |
+| InvoiceDate | Date and time of the invoice |
+| UnitPrice | Price per unit, in pounds sterling |
+| CustomerID | Customer number (missing in some rows) |
+| Country | Customer's country |
+ 
+## Tools
+PostgreSQL, pgAdmin, GitHub
+ 
+## Data Cleaning
