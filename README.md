@@ -39,6 +39,16 @@ To find out what drives sales, which products and customers matter most, and how
 PostgreSQL, pgAdmin, GitHub
  
 ## Data Cleaning
+| Issue | Rows | Action |
+| --- | --- | --- |
+| Extra duplicate rows | 5,268 | Removed, assumed to be entry errors |
+| Missing customer ID | 135,080 | Kept for sales, excluded from customer analysis |
+| Cancelled lines | 9,288 | Flagged and analysed separately |
+| Negative quantity, not cancelled | 1,336 | Excluded from sales |
+| Zero or negative price | 2,517 | Excluded from sales |
+| Postage, fees and other non-products | - | Flagged and excluded from sales |
+
+Issue counts are from the raw data, and some rows have more than one issue.
 
 ## Database Design 
 ```mermaid
