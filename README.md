@@ -39,3 +39,13 @@ To find out what drives sales, which products and customers matter most, and how
 PostgreSQL, pgAdmin, GitHub
  
 ## Data Cleaning
+
+## Database Design 
+```mermaid
+erDiagram
+    customers |o--o{ invoices : places
+    invoices ||--|{ invoice_items : contains
+    products ||--o{ invoice_items : "appears in"
+```
+
+The `sales` view joins invoices, invoice_items and products, and keeps only valid product sales.
