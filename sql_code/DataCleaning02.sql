@@ -67,7 +67,3 @@ WHERE NOT i.is_cancelled
   AND it.quantity > 0
   AND it.unit_price > 0
   AND p.is_product;
-
--- Check: expect 536641 and 522568
-SELECT (SELECT COUNT(*) FROM invoice_items) AS item_rows,
-       (SELECT COUNT(*) FROM sales) AS sales_rows;
