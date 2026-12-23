@@ -50,6 +50,7 @@ PostgreSQL, pgAdmin, GitHub
 
 Issue counts are from the raw data, and some rows have more than one issue.
 
+
 ## Database Design 
 ```mermaid
 erDiagram
